@@ -56,3 +56,8 @@ To resolve this, we want to sanitize URLs to provide an error message when a fie
 
 ## Specific Error Messages
 Currently, our error handling creates a warning image and reference to our GitHub Issues page.  We would like to expand on this to provide specific error handling cases, like Zendesk's API returning an error, or a field referenced in the JSON URL that is not supported.
+
+## TODOS
+
+### Custom Field Naming
+Should `ticket.requester.user_fields.YYY`, `ticket.custom_field_XXXXXX`, `ticket.organization.organization_fields.XXXXXX` be renamed to be consistent?  I noticed that these fields used to be referenced via the `containerContext` object, and are now retrieved via Zendesk API calls.  I'd like to have these fields available, but use consistent naming across them.
